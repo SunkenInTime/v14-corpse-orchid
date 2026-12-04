@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.*
+public/audio/palm-of-a-boy.mp3
+public/audio/auditions/
+preview-shots/
+.DS_Store

@@ -1,0 +1,22 @@
+{
+  "name": "v14-corpse-orchid",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Route V14 Chiaroscuro & Corpse Orchid \u2014 interactive WebGL2 Three.js chiaroscuro scene.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

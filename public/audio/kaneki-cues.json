@@ -1,0 +1,237 @@
+{
+  "voice_id": "GHH9V0B5Zn6RNqkfZ9GW",
+  "voice_name": "Kaneki - Route V14",
+  "audio": "./audio/kaneki-corpse-orchid.mp3",
+  "duration_secs": 24.531,
+  "cues": {
+    "swell": 0.0,
+    "close": 3.74,
+    "darkHold": 8.8,
+    "crimsonPeak": 13.82,
+    "whiteoutReveal": 18.4,
+    "bleed": 21.08,
+    "inkSettle": 24.0
+  },
+  "words": [
+    {
+      "text": "Why",
+      "start": 0.12,
+      "end": 0.26
+    },
+    {
+      "text": "do",
+      "start": 0.32,
+      "end": 0.4
+    },
+    {
+      "text": "beautiful",
+      "start": 0.46,
+      "end": 0.92
+    },
+    {
+      "text": "things...",
+      "start": 1.0,
+      "end": 1.54
+    },
+    {
+      "text": "remind",
+      "start": 2.96,
+      "end": 3.32
+    },
+    {
+      "text": "us",
+      "start": 3.38,
+      "end": 3.46
+    },
+    {
+      "text": "of",
+      "start": 3.52,
+      "end": 3.66
+    },
+    {
+      "text": "death",
+      "start": 3.74,
+      "end": 4.04
+    },
+    {
+      "text": "more",
+      "start": 4.16,
+      "end": 4.28
+    },
+    {
+      "text": "than",
+      "start": 4.32,
+      "end": 4.48
+    },
+    {
+      "text": "life?",
+      "start": 4.56,
+      "end": 4.94
+    },
+    {
+      "text": "...",
+      "start": 4.94,
+      "end": 4.941
+    },
+    {
+      "text": "Strangely,",
+      "start": 6.68,
+      "end": 7.28
+    },
+    {
+      "text": "I",
+      "start": 7.4,
+      "end": 7.52
+    },
+    {
+      "text": "thought",
+      "start": 7.58,
+      "end": 7.8
+    },
+    {
+      "text": "he",
+      "start": 7.86,
+      "end": 7.98
+    },
+    {
+      "text": "was",
+      "start": 8.039,
+      "end": 8.22
+    },
+    {
+      "text": "beautiful.",
+      "start": 8.26,
+      "end": 8.8
+    },
+    {
+      "text": "...",
+      "start": 8.8,
+      "end": 8.801
+    },
+    {
+      "text": "I",
+      "start": 10.72,
+      "end": 10.76
+    },
+    {
+      "text": "was",
+      "start": 10.8,
+      "end": 10.92
+    },
+    {
+      "text": "so",
+      "start": 11.0,
+      "end": 11.18
+    },
+    {
+      "text": "captivated",
+      "start": 11.26,
+      "end": 11.94
+    },
+    {
+      "text": "by",
+      "start": 12.0,
+      "end": 12.18
+    },
+    {
+      "text": "him,",
+      "start": 12.22,
+      "end": 12.36
+    },
+    {
+      "text": "I",
+      "start": 13.82,
+      "end": 13.86
+    },
+    {
+      "text": "didn't",
+      "start": 13.9,
+      "end": 14.14
+    },
+    {
+      "text": "notice",
+      "start": 14.2,
+      "end": 14.56
+    },
+    {
+      "text": "what",
+      "start": 14.62,
+      "end": 14.76
+    },
+    {
+      "text": "lay",
+      "start": 14.82,
+      "end": 14.98
+    },
+    {
+      "text": "beneath",
+      "start": 15.04,
+      "end": 15.38
+    },
+    {
+      "text": "me.",
+      "start": 15.46,
+      "end": 15.68
+    },
+    {
+      "text": "...",
+      "start": 15.68,
+      "end": 15.681
+    },
+    {
+      "text": "It",
+      "start": 17.86,
+      "end": 17.94
+    },
+    {
+      "text": "wasn't",
+      "start": 18.0,
+      "end": 18.32
+    },
+    {
+      "text": "flowers.",
+      "start": 18.4,
+      "end": 19.04
+    },
+    {
+      "text": "...",
+      "start": 19.04,
+      "end": 19.041
+    },
+    {
+      "text": "It",
+      "start": 20.64,
+      "end": 20.7
+    },
+    {
+      "text": "was",
+      "start": 20.76,
+      "end": 20.88
+    },
+    {
+      "text": "an",
+      "start": 20.92,
+      "end": 21.02
+    },
+    {
+      "text": "exorbitant",
+      "start": 21.08,
+      "end": 21.94
+    },
+    {
+      "text": "amount",
+      "start": 22.0,
+      "end": 22.46
+    },
+    {
+      "text": "of...",
+      "start": 22.54,
+      "end": 22.76
+    },
+    {
+      "text": "death.",
+      "start": 24.0,
+      "end": 24.44
+    }
+  ]
+}
